@@ -380,25 +380,25 @@
   color-scheme: light;
 }
 [data-theta-skin="aurum"] {
-  --bg: #0A1428;
-  --panel: #0F1F3D;
-  --raised: #16294C;
-  --fg: #EDE3C8;
-  --muted: #C2B286;
-  --faint: #9A957F;
-  --line: #7A6634;
-  --accent: #D4AF37;
-  --on-accent: #0A1428;
-  --widget: #6FB2F0;
-  --launch: #E6CC85;
-  --zebra: rgba(212,175,55,0.051);
-  --accent2: #6FB2F0;
-  --accent3: #86D3C9;
-  --card: rgba(15,31,61,0.851);
-  --radius: 8px;
+  --bg: #071330;
+  --panel: #0B1A3D;
+  --raised: #12264F;
+  --fg: #EEE6CF;
+  --muted: #AEB7CC;
+  --faint: #7884A3;
+  --line: #6E5A2E;
+  --accent: #D9B45A;
+  --on-accent: #071330;
+  --widget: #4FA8E8;
+  --launch: #E06A4F;
+  --zebra: rgba(217,180,90,0.051);
+  --accent2: #4FA8E8;
+  --accent3: #B8923A;
+  --card: rgba(11,26,61,0.922);
+  --radius: 3px;
   --line-width: 1.5px;
   --hazard: 0px;
-  --shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent), 0 0 14px color-mix(in srgb, var(--accent) 35%, transparent);
+  --shadow: 0 0 0 2px #D9B45A, 0 0 18px rgba(30,100,180,.55);
   --icon-radius: 24%;
   --display: "Oswald", "Noto Sans JP", sans-serif;
   --mono: "Share Tech Mono", ui-monospace, "Noto Sans JP", monospace;
@@ -433,8 +433,7 @@
   background-size: 18px 18px;
 }
 [data-theta-skin="aurum"] .theta-backdrop, .theta-backdrop[data-theta-skin="aurum"] {
-  background-image: radial-gradient(circle, color-mix(in srgb, var(--widget) 10%, transparent) 0.9px, transparent 1.2px) 0 0 / 9px 9px,
-    radial-gradient(ellipse at 50% 32%, #1A3466, #0E1D3A 55%, #060D1C);
+  background-image: radial-gradient(ellipse at 50% 38%, #1F4C96, #0E2860 35%, #071330 65%, #020814);
 }
 /* ボタン・台の影（POP・WINDOW は右下にずらした影、BRAUN・SOFT は浮き出し、DUSK は accent 色で光る縁） */
 .theta-pop-shadow { box-shadow: var(--shadow); }

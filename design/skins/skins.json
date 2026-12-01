@@ -408,38 +408,38 @@
     },
     "aurum": {
       "label": "AURUM（紺と金の操作卓）",
-      "summary": "中ほどが明るい濃い紺に点の地図。区画は地が透ける紺の台（card）に金色でぼんやり光る縁、金の英字の見出し、計器盤の書体",
+      "summary": "Theta OS の SECURED に合わせる。紺のベルベットの地（中ほどが青く明るい）、角を切った紺の台に金のグラデーションの縁と内側の細い金の線、外へ広がる青い光の影、金の細長い英字の見出し",
       "color": {
-        "bg": "#0A1428",
-        "panel": "#0F1F3D",
-        "raised": "#16294C",
-        "fg": "#EDE3C8",
-        "muted": "#C2B286",
-        "faint": "#9A957F",
-        "line": "#7A6634",
-        "accent": "#D4AF37",
-        "onAccent": "#0A1428",
-        "widget": "#6FB2F0",
-        "launch": "#E6CC85",
-        "zebra": "#0DD4AF37",
-        "accent2": "#6FB2F0",
-        "accent3": "#86D3C9",
-        "card": "#D90F1F3D"
+        "bg": "#071330",
+        "panel": "#0B1A3D",
+        "raised": "#12264F",
+        "fg": "#EEE6CF",
+        "muted": "#AEB7CC",
+        "faint": "#7884A3",
+        "line": "#6E5A2E",
+        "accent": "#D9B45A",
+        "onAccent": "#071330",
+        "widget": "#4FA8E8",
+        "launch": "#E06A4F",
+        "zebra": "#0DD9B45A",
+        "accent2": "#4FA8E8",
+        "accent3": "#B8923A",
+        "card": "#EB0B1A3D"
       },
       "pop": true,
-      "backdrop": "aurum",
+      "backdrop": "velvet",
       "hazard": 0,
       "style": "soft",
-      "radius": 8,
+      "radius": 3,
       "font": "hud",
-      "shadow": "glow",
+      "shadow": "agency",
       "iconShape": "round"
     }
   },
   "shape": {
     "hud": "角は丸めない（0dp）。ボタン・入力欄だけ左上を 8dp 斜めに落とす（Chamfer）。線は 1dp",
     "pop": "角は 10dp（ボタン・入力欄は 8dp）。線は 1.5dp。ボタンに右下 3dp の fg 色の影",
-    "fields": "style：作り（hud・pop・term・braun・soft・window・lcd・note・gazee。枠・時計・見出しの形の種類）／radius：角丸 dp／font：hud＝Oswald＋Share Tech Mono・sans＝端末のゴシック・mono＝全部 Share Tech Mono／shadow：none・hard（右下 3dp の fg 色の影）・soft（ぼかした浮き出し）・glow（accent 色で縁がぼんやり光る＋細い縁）／iconShape：square・round（角丸 24%）・circle"
+    "fields": "style：作り（hud・pop・term・braun・soft・window・lcd・note・gazee。枠・時計・見出しの形の種類）／radius：角丸 dp／font：hud＝Oswald＋Share Tech Mono・sans＝端末のゴシック・mono＝全部 Share Tech Mono／shadow：none・hard（右下 3dp の fg 色の影）・soft（ぼかした浮き出し）・glow（accent 色で縁がぼんやり光る＋細い縁）・agency（角を切った台に金のグラデーションの縁と内側の細い金の線、外へ青い光）／iconShape：square・round（角丸 24%）・circle"
   },
   "font": {
     "display": "Oswald（Light・Regular・SemiBold）— 見出し・時計・大きな数字。POP は端末のゴシック",
@@ -454,7 +454,7 @@
     "pixel": "液晶の横線：3dp ごと、fg の 3.5%",
     "dusk": "夕暮れのグラデーション：左上→右下に #D8957F → #9C8078 → #4E6766 → #263D3F、その上に白 4% の 40dp 方眼",
     "dots": "手帳の点の方眼：18dp ごとに半径 1.3dp の点、fg の 13%",
-    "aurum": "紺と金：中ほど（上から 32%）が明るい放射グラデーション #1A3466 → #0E1D3A → #060D1C、その上に 9dp ごとの点の地図（widget の 10%）とところどころの星"
+    "velvet": "紺のベルベット：中ほど（上から 38%）が青く明るい放射グラデーション #1F4C96 → #0E2860 → #071330 → #020814、毛並みの細かい粒、四隅を暗く（Theta OS の SECURED の壁紙に合わせる）"
   },
   "note": "WebView 版などで作り（style）まで真似できないときは、色だけ使えば十分"
 }

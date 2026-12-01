@@ -20,6 +20,7 @@ TECH = '"Share Tech Mono", ui-monospace, "Noto Sans JP", monospace'
 # font の種類 → (見出し, ラベル・数字)
 FONTS = {"hud": (OSWALD, TECH), "sans": (GOTHIC, GOTHIC), "mono": (TECH, TECH)}
 SHADOWS = {"none": "none", "hard": "3px 3px 0 var(--fg)", "soft": "0 6px 16px rgba(0,0,0,.18)",
+           "agency": "0 0 0 2px #D9B45A, 0 0 18px rgba(30,100,180,.55)",
            "glow": "0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent), 0 0 14px color-mix(in srgb, var(--accent) 35%, transparent)"}
 ICON_RADIUS = {"square": "0", "round": "24%", "circle": "50%"}
 # 背景の模様（.theta-backdrop に付ける）
@@ -34,8 +35,7 @@ BACKDROPS = {
     "dusk": ("repeating-linear-gradient(to right, rgba(255,255,255,.04) 0 1px, transparent 1px 40px),\n"
              "    repeating-linear-gradient(to bottom, rgba(255,255,255,.04) 0 1px, transparent 1px 40px),\n"
              "    linear-gradient(to bottom right, #D8957F, #9C8078, #4E6766, #263D3F)"),
-    "aurum": ("radial-gradient(circle, color-mix(in srgb, var(--widget) 10%, transparent) 0.9px, transparent 1.2px) 0 0 / 9px 9px,\n"
-              "    radial-gradient(ellipse at 50% 32%, #1A3466, #0E1D3A 55%, #060D1C)"),
+    "velvet": "radial-gradient(ellipse at 50% 38%, #1F4C96, #0E2860 35%, #071330 65%, #020814)",
     "dots": "radial-gradient(circle, color-mix(in srgb, var(--fg) 13%, transparent) 1.3px, transparent 1.6px)",
 }
 # 模様の繰り返しの大きさ（background-image に書けないもの）
