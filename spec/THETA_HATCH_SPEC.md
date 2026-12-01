@@ -162,6 +162,7 @@ Android の更新は **Theta Home Hatch と Theta KidsHome Hatch（＝更新ハ�
 | `EXPORT`・`IMPORT` | 橋渡し版・新しい版 | ハブ | `docs/MIGRATION.md` §3 |
 | `SCAN` | Meishi・Chirashi（撮って登録するアプリ） | Home など | 下の「撮って登録」 |
 | `CAPTURE` | Camera | Memo など | 下の「撮って返す」 |
+| `STICK` | Home | Memo | 下の「付箋」 |
 
 Intent のほかに、ContentProvider（`<applicationId>.theta`）の窓口もある：共通設定（`info`・`secret`、ハブ）と、アプリの棚（`/shelf`、各アプリ）。決まりは `THETA_SHARED_SETTINGS.md` §4.0〜§4.2。
 
@@ -193,6 +194,25 @@ Intent のほかに、ContentProvider（`<applicationId>.theta`）の窓口も�
 - 返し方：`RESULT_OK`。撮ったものは **1 つでも `ClipData`** に入れ、各項目は `content://` の URI（Camera の FileProvider）で `FLAG_GRANT_READ_URI_PERMISSION` を付ける。`ClipDescription` に MIME（`image/jpeg`・`image/heic`・`video/mp4`・`application/pdf`）を入れ、`getType` でも分かる。最初の項目は `Intent.data` にも入れる。返したファイルは 30 分以上残す（受け取ったらすぐコピーする）。**撮ったものを黙って消さない**：撮るたびに `RESULT_OK`＋`ClipData` を入れておき、「完了」を押さずに戻る・ホームに出る・最近のアプリから閉じても撮った分を返す。消すのは利用者が「捨てる」をはっきり選んだときだけ（確認の既定は「残す」）。何も撮らずにやめたら `RESULT_CANCELED`。呼ぶ側は、`RESULT_OK` 以外でも `ClipData` があれば取り込む。
 - 呼ばれたときは Camera のギャラリー・フォルダに保存しない。Camera の設定「呼ばれたときも自分にも保存」で残せる。XMP などのメタデータはファイルの中に入ったままでよい。
 - 呼ぶ側は `resolveActivity` で対応を確かめ、無ければ今までどおり端末のカメラ（`ACTION_IMAGE_CAPTURE` など）や Google のスキャナを使う。
+
+**付箋（`STICK`）**（2026-12-01、Home 1.28.0 で実装。Memo → Home）
+
+Memo のメモを、Home の画面に付箋として貼る入口。Home の Memo のウィジェットの代わりに使える。
+
+- 送る側（Memo）：`sendBroadcast(Intent("app.thetahatch.action.STICK").setPackage("app.thetahatch.home"))`。送る前に `queryBroadcastReceivers` で受け口があるか確かめ、無ければ今までどおりウィジェットを使う。Manifest の `<queries>` に `app.thetahatch.home` を書く。
+- 受ける側（Home）：**BroadcastReceiver**（画面は出さない）。権限 `app.thetahatch.permission.SHARE`（`protectionLevel="signature"`）で守る。送る側は `<uses-permission android:name="app.thetahatch.permission.SHARE"/>` を書く。
+- extra：
+  - `source`：送ったアプリの catalog の id（`memo`）
+  - `id`：メモの id（**必須**。無ければ受け取らない）
+  - `title`：題名
+  - `text`：本文（200 字まで。長ければ送る側で切る）
+  - `color`：付箋の色 `#RRGGBB`。無ければ空（Home のスキンの色）
+  - `image`：画像。`content://` のみ（送る側は `FLAG_GRANT_READ_URI_PERMISSION` を付けるか、Home に `grantUriPermission` する）
+  - `action`：押したときに開く Intent。`toUri(Intent.URI_INTENT_SCHEME)` の文字列で、`intent:` で始まるものだけ受け付ける
+- 同じ `id` をもう一度送ると、貼ってある付箋の**中身だけ**新しくする（大きさ・並びはそのまま）。
+- Home は Memo の棚 `content://<memo のパッケージ名>.theta/shelf`（`THETA_SHARED_SETTINGS.md` §4.2）を `id` で探して中身を最新にし、`notifyChange` を見張って付箋を新しくする。棚に無ければ（メモが消された）付箋を薄くして「押すとはがす」。
+- 付箋をはがしても Memo のメモは消さない。
+- 付箋を送れるアプリが増えたら、この表に足す。
 
 ## 7. DeskHatch との統合
 
