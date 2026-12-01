@@ -1,5 +1,5 @@
 /* 生成ファイル：tools/gen_skins.py で design/skins/skins.json から作る。手で直さない。
-   <html data-theta-skin="dark|light|pop|alert|scifi|term|braun|soft|window|lcd|dusk|note|gazee|system">（html 以外の要素に付けてもその中だけ切り替わる）。無い・system は端末のダーク／ライトに合わせる。
+   <html data-theta-skin="dark|light|pop|alert|scifi|term|braun|soft|window|lcd|dusk|note|gazee|aurum|system">（html 以外の要素に付けてもその中だけ切り替わる）。無い・system は端末のダーク／ライトに合わせる。
    書体：<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
    （アプリに同梱するときは design/hud-kit/compose/res/font/ の ttf とライセンスを使う） */
 :root {
@@ -379,6 +379,31 @@
   --mono: system-ui, "Noto Sans JP", sans-serif;
   color-scheme: light;
 }
+[data-theta-skin="aurum"] {
+  --bg: #0A1428;
+  --panel: #0F1F3D;
+  --raised: #16294C;
+  --fg: #EDE3C8;
+  --muted: #C2B286;
+  --faint: #9A957F;
+  --line: #7A6634;
+  --accent: #D4AF37;
+  --on-accent: #0A1428;
+  --widget: #6FB2F0;
+  --launch: #E6CC85;
+  --zebra: rgba(212,175,55,0.051);
+  --accent2: #6FB2F0;
+  --accent3: #86D3C9;
+  --card: rgba(15,31,61,0.851);
+  --radius: 8px;
+  --line-width: 1.5px;
+  --hazard: 0px;
+  --shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent), 0 0 14px color-mix(in srgb, var(--accent) 35%, transparent);
+  --icon-radius: 24%;
+  --display: "Oswald", "Noto Sans JP", sans-serif;
+  --mono: "Share Tech Mono", ui-monospace, "Noto Sans JP", monospace;
+  color-scheme: dark;
+}
 
 /* 背景の模様。地を塗る要素に .theta-backdrop を付ける */
 [data-theta-skin="alert"] .theta-backdrop, .theta-backdrop[data-theta-skin="alert"] {
@@ -406,6 +431,10 @@
 [data-theta-skin="note"] .theta-backdrop, .theta-backdrop[data-theta-skin="note"] {
   background-image: radial-gradient(circle, color-mix(in srgb, var(--fg) 13%, transparent) 1.3px, transparent 1.6px);
   background-size: 18px 18px;
+}
+[data-theta-skin="aurum"] .theta-backdrop, .theta-backdrop[data-theta-skin="aurum"] {
+  background-image: radial-gradient(circle, color-mix(in srgb, var(--widget) 10%, transparent) 0.9px, transparent 1.2px) 0 0 / 9px 9px,
+    radial-gradient(ellipse at 50% 32%, #1A3466, #0E1D3A 55%, #060D1C);
 }
 /* ボタン・台の影（POP・WINDOW は右下にずらした影、BRAUN・SOFT は浮き出し、DUSK は accent 色で光る縁） */
 .theta-pop-shadow { box-shadow: var(--shadow); }

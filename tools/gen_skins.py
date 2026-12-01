@@ -13,7 +13,7 @@ COLOR_KEYS = ["bg", "panel", "raised", "fg", "muted", "faint", "line", "accent",
               "widget", "launch", "zebra", "accent2", "accent3"]
 KT_NAMES = {"dark": "DarkPalette", "light": "LightPalette", "pop": "PopPalette",
             "alert": "AlertPalette", "scifi": "SciFiPalette", "term": "TermPalette", "braun": "BraunPalette",
-            "soft": "SoftPalette", "window": "WindowPalette", "lcd": "LcdPalette", "dusk": "DuskPalette", "note": "NotePalette", "gazee": "GazeePalette"}
+            "soft": "SoftPalette", "window": "WindowPalette", "lcd": "LcdPalette", "dusk": "DuskPalette", "note": "NotePalette", "gazee": "GazeePalette", "aurum": "AurumPalette"}
 GOTHIC = 'system-ui, "Noto Sans JP", sans-serif'
 OSWALD = '"Oswald", "Noto Sans JP", sans-serif'
 TECH = '"Share Tech Mono", ui-monospace, "Noto Sans JP", monospace'
@@ -34,6 +34,8 @@ BACKDROPS = {
     "dusk": ("repeating-linear-gradient(to right, rgba(255,255,255,.04) 0 1px, transparent 1px 40px),\n"
              "    repeating-linear-gradient(to bottom, rgba(255,255,255,.04) 0 1px, transparent 1px 40px),\n"
              "    linear-gradient(to bottom right, #D8957F, #9C8078, #4E6766, #263D3F)"),
+    "aurum": ("radial-gradient(circle, color-mix(in srgb, var(--widget) 10%, transparent) 0.9px, transparent 1.2px) 0 0 / 9px 9px,\n"
+              "    radial-gradient(ellipse at 50% 32%, #1A3466, #0E1D3A 55%, #060D1C)"),
     "dots": "radial-gradient(circle, color-mix(in srgb, var(--fg) 13%, transparent) 1.3px, transparent 1.6px)",
 }
 # 模様の繰り返しの大きさ（background-image に書けないもの）

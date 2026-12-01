@@ -17,7 +17,8 @@
       "lcd",
       "dusk",
       "note",
-      "gazee"
+      "gazee",
+      "aurum"
     ],
     "default": "system",
     "system": "端末がダークなら dark、ライトなら light"
@@ -404,6 +405,35 @@
       "font": "sans",
       "shadow": "none",
       "iconShape": "square"
+    },
+    "aurum": {
+      "label": "AURUM（紺と金の操作卓）",
+      "summary": "中ほどが明るい濃い紺に点の地図。区画は地が透ける紺の台（card）に金色でぼんやり光る縁、金の英字の見出し、計器盤の書体",
+      "color": {
+        "bg": "#0A1428",
+        "panel": "#0F1F3D",
+        "raised": "#16294C",
+        "fg": "#EDE3C8",
+        "muted": "#C2B286",
+        "faint": "#9A957F",
+        "line": "#7A6634",
+        "accent": "#D4AF37",
+        "onAccent": "#0A1428",
+        "widget": "#6FB2F0",
+        "launch": "#E6CC85",
+        "zebra": "#0DD4AF37",
+        "accent2": "#6FB2F0",
+        "accent3": "#86D3C9",
+        "card": "#D90F1F3D"
+      },
+      "pop": true,
+      "backdrop": "aurum",
+      "hazard": 0,
+      "style": "soft",
+      "radius": 8,
+      "font": "hud",
+      "shadow": "glow",
+      "iconShape": "round"
     }
   },
   "shape": {
@@ -423,7 +453,8 @@
     "lines": "白い方眼：36dp ごと、白の 22%",
     "pixel": "液晶の横線：3dp ごと、fg の 3.5%",
     "dusk": "夕暮れのグラデーション：左上→右下に #D8957F → #9C8078 → #4E6766 → #263D3F、その上に白 4% の 40dp 方眼",
-    "dots": "手帳の点の方眼：18dp ごとに半径 1.3dp の点、fg の 13%"
+    "dots": "手帳の点の方眼：18dp ごとに半径 1.3dp の点、fg の 13%",
+    "aurum": "紺と金：中ほど（上から 32%）が明るい放射グラデーション #1A3466 → #0E1D3A → #060D1C、その上に 9dp ごとの点の地図（widget の 10%）とところどころの星"
   },
   "note": "WebView 版などで作り（style）まで真似できないときは、色だけ使えば十分"
 }

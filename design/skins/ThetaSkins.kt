@@ -388,7 +388,34 @@ val GazeePalette = Palette(
     iconShape = "square",
 )
 
-/** 設定 ui.skin の値（system・dark・light・pop・alert・scifi・term・braun・soft・window・lcd・dusk・note・gazee）から配色を決める。 */
+/** AURUM（紺と金の操作卓）：中ほどが明るい濃い紺に点の地図。区画は地が透ける紺の台（card）に金色でぼんやり光る縁、金の英字の見出し、計器盤の書体 */
+val AurumPalette = Palette(
+    bg = Color(0xFF0A1428),
+    panel = Color(0xFF0F1F3D),
+    raised = Color(0xFF16294C),
+    fg = Color(0xFFEDE3C8),
+    muted = Color(0xFFC2B286),
+    faint = Color(0xFF9A957F),
+    line = Color(0xFF7A6634),
+    accent = Color(0xFFD4AF37),
+    onAccent = Color(0xFF0A1428),
+    widget = Color(0xFF6FB2F0),
+    launch = Color(0xFFE6CC85),
+    zebra = Color(0x0DD4AF37),
+    accent2 = Color(0xFF6FB2F0),
+    accent3 = Color(0xFF86D3C9),
+    pop = true,
+    backdrop = "aurum",
+    hazard = 0.dp,
+    style = "soft",
+    radius = 8.dp,
+    font = "hud",
+    shadow = "glow",
+    iconShape = "round",
+    card = Color(0xD90F1F3D),
+)
+
+/** 設定 ui.skin の値（system・dark・light・pop・alert・scifi・term・braun・soft・window・lcd・dusk・note・gazee・aurum）から配色を決める。 */
 fun paletteFor(skin: String, systemDark: Boolean): Palette = when (skin) {
     "dark" -> DarkPalette
     "light" -> LightPalette
@@ -403,5 +430,6 @@ fun paletteFor(skin: String, systemDark: Boolean): Palette = when (skin) {
     "dusk" -> DuskPalette
     "note" -> NotePalette
     "gazee" -> GazeePalette
+    "aurum" -> AurumPalette
     else -> if (systemDark) DarkPalette else LightPalette
 }
