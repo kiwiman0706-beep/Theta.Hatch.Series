@@ -21,14 +21,19 @@
 
 ## 方針
 
-- Electron は Wayland で「最前面・枠なし・画面上端の予約」がきれいにできないので、Linux 版は Quickshell（QML）で作り直す。上のバーにボタンを並べ、真下にドロワーを出す
-- 設定は DeskHatch の書き出しファイル（`{ app: "smartsuite.next", version: 1, data: { "ss.tabs": … } }`）と同じ形で `~/.config/theta/deskhatch.json` に置く。Windows・Mac で書き出したファイルをそのまま置けば、同じボタンが並ぶ（Linux で使えない種類は飛ばす）
-- 種類ごとの作り方（**Web ページの埋め込みはしない**。本家は webview で埋め込むが、Linux 版は自前の UI で描く）
-  - メール・カレンダー・ToDo：Google のデータを GNOME オンラインアカウント経由で取り（テストユーザー登録なし）、QML で描く。テーマの色・書体にそのまま揃う
-  - `folder`・`files`：QML のファイル一覧（画像はサムネイル、開くのは既定のアプリ）
-  - `tool`：`clock`（タイマー・ストップウォッチ）・`clipboard`（cliphist の履歴）から
-  - 自前の UI にできない Web サービス（Gemini・マップ・翻訳など）：ボタンから Chrome のアプリ窓で開く（埋め込まない）
-- 段階：1 ボタンとドロワー・メール・カレンダー・フォルダ・道具 → 2 クリップ・ランチャー・ToDo → 3 Vault の共通設定・スキン
+- Electron は Wayland で「最前面・枠なし・画面の端の予約」がきれいにできないので、Linux 版は Quickshell（QML）で作り直し、Theta OS のシェルに統合する
+- 画面の構成（上下のバーで挟み、左右の端にタブ）
+  - 上：左＝メニュー（θ）、中央＝検索（打つそばから下へ伸びる）、右＝状態とシステムトレイ
+  - 下：ドックとランチャー（START＝すべてのアプリ）、通知の領域
+  - 左右の端：HomeHatch のようなタブ。押すとその側からドロワーが出る
+- タブの中身は HomeHatch の「ふつうのタブ」の形（1 つのタブに中身をいくつでも、全幅か半分）。**Web ページは埋め込まない**
+  - 予定・メール：GNOME オンラインアカウントで Google にログイン（テストユーザー登録なし）し、自前の UI で描く。メールは一覧まで、読む・書くは Chrome の Gmail
+  - フォルダ：一覧・グリッド、サムネイル、Space で QuickLook（Sushi）
+  - 時計・タイマー・ストップウォッチ、クリップボードの履歴
+  - Web サービス（Gemini・マップなど）：Chrome のアプリ窓で開くボタン
+  - MUSIC：Music Hatch と同じく Tailscale 経由で NAS の音楽（WebDAV・Audio Station）、再生は mpv。棚はライブラリ規則（`music` 直下の `▶` の棚）
+- 設定は `~/.config/theta/tabs.json`。DeskHatch の書き出しファイル（`{ app: "smartsuite.next", … }`）を読み込むと同じボタンに変換（Web ページは Chrome で開くボタン）
+- 段階：1 タブとドロワー・予定・メール・フォルダ・道具・トレイを上へ → 2 HomeHatch から（カテゴリーのタブとジャンル分け・START・アイコン・声で起動（Vosk＋Gemini の呼び方））・人・通知 → 3 MUSIC（BGM）・Clip・Vault の共通設定とスキン
 
 ## 決めてほしいこと
 
