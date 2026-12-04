@@ -49,6 +49,18 @@
 - [ ] rename：対象外
 - [ ] release：theta-os-by-nix の main に入れた時点で配布
 
+## 段階 1 の進み（2026-12-04）
+
+- [x] 左右の端のタブとドロワー（`shell/AgencyRail.qml`、並びは `~/.config/theta/tabs.json`）
+- [x] フォルダ（格子・一覧、画像は縮小表示）・時計とタイマーとストップウォッチ・クリップボード履歴・Web ボタン（アプリの窓で開く）
+- [x] システムトレイを上のバーの右へ
+- [x] GNOME オンラインアカウント・evolution-data-server・gnome-keyring（`modules/system/accounts.nix`）と `theta-accounts`（予定・未読メールを JSON に）
+- [x] 予定（今日から数日・月の表）とメール（未読。押すと Gmail で開く）のドロワー
+- [ ] 下のバー：START（全アプリ）と通知
+- [ ] DeskHatch の書き出しファイルから tabs.json を作る
+- [ ] タブの編集（右クリック）
+- [ ] フォルダでの QuickLook（Nautilus と Sushi）
+
 ## 実機で確かめること
 
 - [ ] GNOME オンラインアカウントで Google を登録し、メール・カレンダーが読める
