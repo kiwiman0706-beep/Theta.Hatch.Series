@@ -4,7 +4,7 @@
 
 - 更新：2026-12-04
 - スレッド：https://claude.ai/code/session_012DXkbxtWbxBxgLvTqWaxbo
-- 状態：作業中（Linux 版の段階 1）
+- 状態：作業中（Linux 版の段階 1 は済み。実機での確認待ち。次は段階 2）
 
 ## 今と目標
 
@@ -56,10 +56,10 @@
 - [x] システムトレイを上のバーの右へ
 - [x] GNOME オンラインアカウント・evolution-data-server・gnome-keyring（`modules/system/accounts.nix`）と `theta-accounts`（予定・未読メールを JSON に）
 - [x] 予定（今日から数日・月の表）とメール（未読。押すと Gmail で開く）のドロワー
-- [ ] 下のバー：START（全アプリ）と通知
-- [ ] DeskHatch の書き出しファイルから tabs.json を作る
-- [ ] タブの編集（右クリック）
-- [ ] フォルダでの QuickLook（Nautilus と Sushi）
+- [x] 下のバー：START（全アプリ・絞り込み・右クリックでドックへ）と通知（SECURED ではシェルが受け取り、右下に出して、ベルから一覧）
+- [x] DeskHatch の書き出しファイルから tabs.json を作る（`theta-theme tabs-import`。Web のページはメール・カレンダーは自前の表示へ、ほかは WEB タブのボタンへ。電卓・ランチャーなどは持ってこない）
+- [x] タブの編集（帯の右クリック：並べ替え・左右の移動・名前・幅・削除・追加・取り込み・初期化）
+- [x] フォルダで Space ＝中身をのぞく（Sushi）。ふだんのファイラーを Nautilus（縮小表示）に、Yazi はキーボード用に
 
 ## 実機で確かめること
 
