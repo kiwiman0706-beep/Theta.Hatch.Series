@@ -557,7 +557,8 @@
         "packageName": "app.thetahatch.music"
       },
       "platforms": [
-        "android"
+        "android",
+        "linux"
       ],
       "autoUpdate": false,
       "vault": false,
