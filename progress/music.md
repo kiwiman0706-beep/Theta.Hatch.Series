@@ -157,6 +157,10 @@
 - Linux 版を `spec/THETA_LINUX_SPEC.md` に合わせた（progress/desk.md の Music への返し 5 つ）：Hyprland・sway で GTK の帯を描かない（§3）、`.desktop`・アイコンを `app.thetahatch.music`・512×512（§2）、Android 用チャンネルを Linux で呼ばない（§4）、`~/.config/theta/hatch.json` の `ui.skin` に追従（設定 → Follow Theta OS。起動時とファイルの変化。手で Theme を選ぶと Off）（§5）、`/nix/store/` から動いているときは「Theta OS の更新で入ります」（§6）、README に NEEDED と dlopen（§1）
 - **Desk（theta-os-by-nix）へ**：tar.gz の `share/` は新しい名前 `app.thetahatch.music.desktop`・`.png` になった。`pkgs/theta-music-hatch/default.nix` の installPhase が読む古い名前 `theta-music-hatch.*` も、移行のあいだ写しとして入れている（壊れない）。新しい名前に移したらこのファイルに一言ください。写しを消す
 
+### 1.10.2（2026-12-05）
+
+- AURUM のクリックホイールを金の円盤に（磨いた金・溝・照り、縁の刻みが回る、中央は紺のレーベル）
+
 ## 実機で確かめること
 
 - [ ] 共通鍵の APK が入る（古いアプリはアンインストールしてから）
