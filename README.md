@@ -2,7 +2,7 @@
 
 Theta.xxx.Hatch シリーズの作品一覧と、シリーズ共通のガイドライン（仕様・デザイン・鍵）の正本です。
 
-## 最新ガイドラインの要点（2026-11-19 時点）
+## 最新ガイドラインの要点（2026-12-05 時点）
 
 新しいアプリを作るときは、まず「このガイドラインに合わせるか」を決めます。合わせる場合の要点は次のとおりです（詳しくはリンク先）。
 
@@ -25,6 +25,7 @@ Theta.xxx.Hatch シリーズの作品一覧と、シリーズ共通のガイド�
 | 15 | PC から操作（構想） | ADB（USB・Wi-Fi）で PC から入れる・初期設定・設定・状態・操作。各アプリは `dumpsys` の状態と、`android.permission.DUMP` で守った操作の窓口を持つ。PC の CLI（hatchctl）と画面（Theta Console Hatch）、ローカルの Claude に「やっといて」 | [ADB 仕様](spec/THETA_ADB_SPEC.md) |
 | 16 | TV（構想） | Android TV／Google TV を中心に、できる物は webOS にも。Book・Movie・Music・Photo を TV で、Home は広告のない軽いスマート TV のホームに。リモコンだけで操作、10 フィートの画面、同じ APK に TV の画面を足す | [TV 仕様](spec/THETA_TV_SPEC.md) |
 | 17 | NAS のライブラリ | 映画・音楽・写真・本の並べ方と名前（Jellyfin・Synology Photos・Calibre などでもそのまま読める形）。音楽は `music` 直下の **`▶` で始まる棚**（Movie と同じ。棚の外は読まない）。**ミュージックビデオは `music/▶ミュージックビデオ/<アーティスト>/<アーティスト> - <曲名> (<年>).mp4`＋`.nfo` に置き Theta Music Hatch で管理**（Movie Hatch では扱わない）。整理は Claude に任せてよいが、スナップショット→変更案 CSV→確認→実行→記録、消さない | [ライブラリ規則](spec/THETA_LIBRARY_SPEC.md)・[依頼文](docs/PROMPT_NAS_ORGANIZE.md)（音楽は Music の `docs/naming-convention.md`・`PROMPT_LOCAL_ORGANIZE.md`） |
+| 18 | Linux 版 | 同じ Release に `<名前>-<版>-linux-x64.tar.gz`。窓の app_id・`.desktop` のファイル名・アイコン名を `app.thetahatch.<名前>` にそろえる。Hyprland・sway では GTK の見出しの帯を描かない（Theta OS が帯と × を描く）。Android だけの機能は `Platform.isAndroid` で分ける。秘密は鍵束。スキンは Theta OS の `~/.config/theta/hatch.json` の `ui.skin`。アプリの中で自分を更新しない（Theta OS は Nix のパッケージにして入れる）。dlopen するライブラリ（libmpv など）も README に書く | [Linux 版の決まり](spec/THETA_LINUX_SPEC.md) |
 
 ## 作品一覧
 
