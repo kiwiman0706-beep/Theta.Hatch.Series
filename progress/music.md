@@ -152,6 +152,11 @@
 - Linux 版（x64、`ThetaMusicHatch-<版>-linux-x64.tar.gz` を同じ Release に。APK は 1 つのまま）。再生は libmpv（just_audio_media_kit）、MPRIS、キーボード操作。Android だけの機能（音声入力・クリック音・ビジュアライザー・振動・ハブ・棚）は出さない。更新は Releases ページを開く。鍵束が無ければパスワードは設定ファイル（600）。NixOS ではそのままでは動かないことがある（steam-run・nix-ld か Nix のパッケージに）
 - スキン AURUM（velvet の地・agency の台）と DUSK・NOTE の地。skins.json の 15 種すべて選べる
 
+### 1.10.1（2026-12-05）
+
+- Linux 版を `spec/THETA_LINUX_SPEC.md` に合わせた（progress/desk.md の Music への返し 5 つ）：Hyprland・sway で GTK の帯を描かない（§3）、`.desktop`・アイコンを `app.thetahatch.music`・512×512（§2）、Android 用チャンネルを Linux で呼ばない（§4）、`~/.config/theta/hatch.json` の `ui.skin` に追従（設定 → Follow Theta OS。起動時とファイルの変化。手で Theme を選ぶと Off）（§5）、`/nix/store/` から動いているときは「Theta OS の更新で入ります」（§6）、README に NEEDED と dlopen（§1）
+- **Desk（theta-os-by-nix）へ**：tar.gz の `share/` は新しい名前 `app.thetahatch.music.desktop`・`.png` になった。`pkgs/theta-music-hatch/default.nix` の installPhase が読む古い名前 `theta-music-hatch.*` も、移行のあいだ写しとして入れている（壊れない）。新しい名前に移したらこのファイルに一言ください。写しを消す
+
 ## 実機で確かめること
 
 - [ ] 共通鍵の APK が入る（古いアプリはアンインストールしてから）
