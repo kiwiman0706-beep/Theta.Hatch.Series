@@ -4,7 +4,7 @@
 
 - 更新：2026-11-15
 - スレッド：https://claude.ai/code/session_012DXkbyha4qRNRU1wCiPjQm
-- 状態：実機確認待ち（0.12.1 を Releases に出した。決定ボタンの長押しで声で聞く。NAS のえいが（mpv）・おんがく・しゃしん・ほんを内蔵、さがす。Gemini に聞く（Google 検索・マップ）・声で予定とやることを入れる（確認してから。Calendar の書き込みと Tasks の許可）。スマホで設定を入れる（LAN の QR）。試作のデザインのクロスバー・レスキュー。実機はローカルの Claude に依頼予定：docs/PROMPT_LOCAL_INSTALL.md）
+- 状態：実機確認待ち（0.13.0 を Releases に出した。決定ボタンの長押しで声で聞く。クロスバーの見出しは英字＋ふりがな、スキン AURUM（Home.Hatch と同じ。skins.json に無いので TVhome の中に置いた）。NAS のえいが（mpv）・おんがく・しゃしん・ほんを内蔵、さがす。Gemini に聞く（Google 検索・マップ）・声で予定とやることを入れる（確認してから。Calendar の書き込みと Tasks の許可）。スマホで設定を入れる（LAN の QR）。試作のデザインのクロスバー・レスキュー。実機はローカルの Claude に依頼予定：docs/PROMPT_LOCAL_INSTALL.md）
 
 ## 今と目標
 
@@ -47,6 +47,7 @@
 - [ ] ほかのアプリの `<queries>`・`UPDATE` の送り先に `app.thetahatch.tvhome` を足す（TV に入れる Music・Book・Photo・Movie）
 - [ ] THETA_TV_SPEC §2・§3 を「Home の TV 版は TVhome（別 APK）」に直す
 - [ ] README の作品一覧に追加
+- [ ] `design/skins/skins.json` に AURUM（紺と金。Home.Hatch の ui/Theme.kt の AurumPalette と velvet の壁紙）を足す。TVhome は今 `ui/Aurum.kt` に手で置いている（入ったら生成ファイルに置き換える）
 
 ## 決めてほしいこと
 
@@ -63,11 +64,11 @@
 - [x] update：更新をハブに頼む形に（ハブはハブ機能）
 - [x] settings：共通設定をハブから受け取る（ハブは配る側）
 - [x] rename：改名後の名前に合わせて URL・リンクを直した
-- [x] release：新しい版を Releases に出した（v0.12.1）
+- [x] release：新しい版を Releases に出した（v0.13.0）
 
 ## 実機で確かめること
 
-- [ ] ADB で入れて起動・リモコンで操作（決定の長押しでメニューが出るか）
+- [ ] ADB で入れて起動・リモコンで操作（決定の長押しで「こえで きく」が開くか）
 - [ ] テレビの入口：HDMI の切り替え、地デジ・BS・録画の Intent（`dumpsys … probe`）
 - [ ] 自動更新：Release を見つけて確認なしで入れられるか
 - [ ] 既定のホームにしたときのホームボタン・再起動・電源の入れ直し
