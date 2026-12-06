@@ -88,6 +88,8 @@
   - `theta_music/series` の MethodChannel を Linux でも呼んでいて MissingPluginException がログに出る → spec §4
   - `hatch.json` の `ui.skin` を読んでスキンを合わせる → spec §5
   - 「更新」は `/nix/store/` から動いているとき「Theta OS の更新で入ります」に → spec §6
+- [x] spec §9「シェル統合」（2026-12-06）：棚の JSON（`~/.local/state/theta/shelf/`）、`--open <id>` と 1 つだけ動かす、ファイルを開く `%U`・`MimeType`、MPRIS の名前と中身。Movie・Photo・Book の Linux 版はこれに従って各スレッドで作る
+- [ ] Theta OS 側：端のタブに棚を出す（Movie・Photo・Book の Linux 版が出てから）
 
 ## 実機で確かめること
 
