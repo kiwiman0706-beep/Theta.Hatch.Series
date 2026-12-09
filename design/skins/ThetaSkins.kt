@@ -27,7 +27,7 @@ data class Palette(
     val backdrop: String = "",
     /** 見出しの上の警告の帯の太さ。 */
     val hazard: Dp = 4.dp,
-    /** 作り：hud・pop・term・braun・soft・window・lcd・note・gazee（枠・時計・見出しの形の種類）。 */
+    /** 作り：hud・pop・term・braun・soft・window・lcd・note・gazee・studio（枠・時計・見出しの形の種類）。 */
     val style: String = "hud",
     /** 角丸の大きさ。 */
     val radius: Dp = 0.dp,
@@ -415,7 +415,34 @@ val AurumPalette = Palette(
     card = Color(0xEB0B1A3D),
 )
 
-/** 設定 ui.skin の値（system・dark・light・pop・alert・scifi・term・braun・soft・window・lcd・dusk・note・gazee・aurum）から配色を決める。 */
+/** STUDIO（灰色の製図台）：淡い灰色の空と床、地平線と遠近の床の方眼。区画は薄い白の台を細い線で囲み、見出しは上に小さな灰色の文字。選んでいるものは黒い帯に白い文字 */
+val StudioPalette = Palette(
+    bg = Color(0xFFD3D7DA),
+    panel = Color(0xFFE6E8EA),
+    raised = Color(0xFFDCDFE2),
+    fg = Color(0xFF141618),
+    muted = Color(0xFF4A4F55),
+    faint = Color(0xFF5F656B),
+    line = Color(0xFF8C9298),
+    accent = Color(0xFF111315),
+    onAccent = Color(0xFFF2F3F4),
+    widget = Color(0xFF3A3F45),
+    launch = Color(0xFF6B7178),
+    zebra = Color(0x0A000000),
+    accent2 = Color(0xFF3A3F45),
+    accent3 = Color(0xFF6B7178),
+    pop = false,
+    backdrop = "studio",
+    hazard = 0.dp,
+    style = "studio",
+    radius = 0.dp,
+    font = "sans",
+    shadow = "none",
+    iconShape = "square",
+    card = Color(0x80F4F5F6),
+)
+
+/** 設定 ui.skin の値（system・dark・light・pop・alert・scifi・term・braun・soft・window・lcd・dusk・note・gazee・aurum・studio）から配色を決める。 */
 fun paletteFor(skin: String, systemDark: Boolean): Palette = when (skin) {
     "dark" -> DarkPalette
     "light" -> LightPalette
@@ -431,5 +458,6 @@ fun paletteFor(skin: String, systemDark: Boolean): Palette = when (skin) {
     "note" -> NotePalette
     "gazee" -> GazeePalette
     "aurum" -> AurumPalette
+    "studio" -> StudioPalette
     else -> if (systemDark) DarkPalette else LightPalette
 }

@@ -18,7 +18,8 @@
       "dusk",
       "note",
       "gazee",
-      "aurum"
+      "aurum",
+      "studio"
     ],
     "default": "system",
     "system": "端末がダークなら dark、ライトなら light"
@@ -434,12 +435,41 @@
       "font": "hud",
       "shadow": "agency",
       "iconShape": "round"
+    },
+    "studio": {
+      "label": "STUDIO（灰色の製図台）",
+      "summary": "淡い灰色の空と床、地平線と遠近の床の方眼。区画は薄い白の台を細い線で囲み、見出しは上に小さな灰色の文字。選んでいるものは黒い帯に白い文字",
+      "color": {
+        "bg": "#D3D7DA",
+        "panel": "#E6E8EA",
+        "raised": "#DCDFE2",
+        "fg": "#141618",
+        "muted": "#4A4F55",
+        "faint": "#5F656B",
+        "line": "#8C9298",
+        "accent": "#111315",
+        "onAccent": "#F2F3F4",
+        "widget": "#3A3F45",
+        "launch": "#6B7178",
+        "zebra": "#0A000000",
+        "accent2": "#3A3F45",
+        "accent3": "#6B7178",
+        "card": "#80F4F5F6"
+      },
+      "pop": false,
+      "backdrop": "studio",
+      "hazard": 0,
+      "style": "studio",
+      "radius": 0,
+      "font": "sans",
+      "shadow": "none",
+      "iconShape": "square"
     }
   },
   "shape": {
     "hud": "角は丸めない（0dp）。ボタン・入力欄だけ左上を 8dp 斜めに落とす（Chamfer）。線は 1dp",
     "pop": "角は 10dp（ボタン・入力欄は 8dp）。線は 1.5dp。ボタンに右下 3dp の fg 色の影",
-    "fields": "style：作り（hud・pop・term・braun・soft・window・lcd・note・gazee。枠・時計・見出しの形の種類）／radius：角丸 dp／font：hud＝Oswald＋Share Tech Mono・sans＝端末のゴシック・mono＝全部 Share Tech Mono／shadow：none・hard（右下 3dp の fg 色の影）・soft（ぼかした浮き出し）・glow（accent 色で縁がぼんやり光る＋細い縁）・agency（角を切った台に金のグラデーションの縁と内側の細い金の線、外へ青い光）／iconShape：square・round（角丸 24%）・circle"
+    "fields": "style：作り（hud・pop・term・braun・soft・window・lcd・note・gazee・studio。枠・時計・見出しの形の種類）／radius：角丸 dp／font：hud＝Oswald＋Share Tech Mono・sans＝端末のゴシック・mono＝全部 Share Tech Mono／shadow：none・hard（右下 3dp の fg 色の影）・soft（ぼかした浮き出し）・glow（accent 色で縁がぼんやり光る＋細い縁）・agency（角を切った台に金のグラデーションの縁と内側の細い金の線、外へ青い光）／iconShape：square・round（角丸 24%）・circle"
   },
   "font": {
     "display": "Oswald（Light・Regular・SemiBold）— 見出し・時計・大きな数字。POP は端末のゴシック",
@@ -454,7 +484,8 @@
     "pixel": "液晶の横線：3dp ごと、fg の 3.5%",
     "dusk": "夕暮れのグラデーション：左上→右下に #D8957F → #9C8078 → #4E6766 → #263D3F、その上に白 4% の 40dp 方眼",
     "dots": "手帳の点の方眼：18dp ごとに半径 1.3dp の点、fg の 13%",
-    "velvet": "紺のベルベット：中ほど（上から 38%）が青く明るい放射グラデーション #1F4C96 → #0E2860 → #071330 → #020814、毛並みの細かい粒、四隅を暗く（Theta OS の SECURED の壁紙に合わせる）"
+    "velvet": "紺のベルベット：中ほど（上から 38%）が青く明るい放射グラデーション #1F4C96 → #0E2860 → #071330 → #020814、毛並みの細かい粒、四隅を暗く（Theta OS の SECURED の壁紙に合わせる）",
+    "studio": "灰色の製図台：上から #B9BEC2 → 地平線（58%）で #E2E5E7 → 床 #C6CACE、地平線に薄い線、床に消える点が中ほどの遠近の方眼（黒の 7%）"
   },
   "note": "WebView 版などで作り（style）まで真似できないときは、色だけ使えば十分"
 }

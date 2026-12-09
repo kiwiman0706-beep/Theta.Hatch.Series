@@ -13,7 +13,7 @@ COLOR_KEYS = ["bg", "panel", "raised", "fg", "muted", "faint", "line", "accent",
               "widget", "launch", "zebra", "accent2", "accent3"]
 KT_NAMES = {"dark": "DarkPalette", "light": "LightPalette", "pop": "PopPalette",
             "alert": "AlertPalette", "scifi": "SciFiPalette", "term": "TermPalette", "braun": "BraunPalette",
-            "soft": "SoftPalette", "window": "WindowPalette", "lcd": "LcdPalette", "dusk": "DuskPalette", "note": "NotePalette", "gazee": "GazeePalette", "aurum": "AurumPalette"}
+            "soft": "SoftPalette", "window": "WindowPalette", "lcd": "LcdPalette", "dusk": "DuskPalette", "note": "NotePalette", "gazee": "GazeePalette", "aurum": "AurumPalette", "studio": "StudioPalette"}
 GOTHIC = 'system-ui, "Noto Sans JP", sans-serif'
 OSWALD = '"Oswald", "Noto Sans JP", sans-serif'
 TECH = '"Share Tech Mono", ui-monospace, "Noto Sans JP", monospace'
@@ -36,6 +36,7 @@ BACKDROPS = {
              "    repeating-linear-gradient(to bottom, rgba(255,255,255,.04) 0 1px, transparent 1px 40px),\n"
              "    linear-gradient(to bottom right, #D8957F, #9C8078, #4E6766, #263D3F)"),
     "velvet": "radial-gradient(ellipse at 50% 38%, #1F4C96, #0E2860 35%, #071330 65%, #020814)",
+    "studio": "linear-gradient(to bottom, #B9BEC2, #E2E5E7 58%, #D9DCDF 60%, #C6CACE)",
     "dots": "radial-gradient(circle, color-mix(in srgb, var(--fg) 13%, transparent) 1.3px, transparent 1.6px)",
 }
 # 模様の繰り返しの大きさ（background-image に書けないもの）
@@ -139,7 +140,7 @@ def make_kt(data):
         "    val backdrop: String = \"\",",
         "    /** 見出しの上の警告の帯の太さ。 */",
         "    val hazard: Dp = 4.dp,",
-        "    /** 作り：hud・pop・term・braun・soft・window・lcd・note・gazee（枠・時計・見出しの形の種類）。 */",
+        "    /** 作り：hud・pop・term・braun・soft・window・lcd・note・gazee・studio（枠・時計・見出しの形の種類）。 */",
         "    val style: String = \"hud\",",
         "    /** 角丸の大きさ。 */",
         "    val radius: Dp = 0.dp,",

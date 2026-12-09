@@ -1,5 +1,5 @@
 /* 生成ファイル：tools/gen_skins.py で design/skins/skins.json から作る。手で直さない。
-   <html data-theta-skin="dark|light|pop|alert|scifi|term|braun|soft|window|lcd|dusk|note|gazee|aurum|system">（html 以外の要素に付けてもその中だけ切り替わる）。無い・system は端末のダーク／ライトに合わせる。
+   <html data-theta-skin="dark|light|pop|alert|scifi|term|braun|soft|window|lcd|dusk|note|gazee|aurum|studio|system">（html 以外の要素に付けてもその中だけ切り替わる）。無い・system は端末のダーク／ライトに合わせる。
    書体：<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
    （アプリに同梱するときは design/hud-kit/compose/res/font/ の ttf とライセンスを使う） */
 :root {
@@ -404,6 +404,31 @@
   --mono: "Share Tech Mono", ui-monospace, "Noto Sans JP", monospace;
   color-scheme: dark;
 }
+[data-theta-skin="studio"] {
+  --bg: #D3D7DA;
+  --panel: #E6E8EA;
+  --raised: #DCDFE2;
+  --fg: #141618;
+  --muted: #4A4F55;
+  --faint: #5F656B;
+  --line: #8C9298;
+  --accent: #111315;
+  --on-accent: #F2F3F4;
+  --widget: #3A3F45;
+  --launch: #6B7178;
+  --zebra: rgba(0,0,0,0.039);
+  --accent2: #3A3F45;
+  --accent3: #6B7178;
+  --card: rgba(244,245,246,0.502);
+  --radius: 0px;
+  --line-width: 1px;
+  --hazard: 0px;
+  --shadow: none;
+  --icon-radius: 0;
+  --display: system-ui, "Noto Sans JP", sans-serif;
+  --mono: system-ui, "Noto Sans JP", sans-serif;
+  color-scheme: light;
+}
 
 /* 背景の模様。地を塗る要素に .theta-backdrop を付ける */
 [data-theta-skin="alert"] .theta-backdrop, .theta-backdrop[data-theta-skin="alert"] {
@@ -434,6 +459,9 @@
 }
 [data-theta-skin="aurum"] .theta-backdrop, .theta-backdrop[data-theta-skin="aurum"] {
   background-image: radial-gradient(ellipse at 50% 38%, #1F4C96, #0E2860 35%, #071330 65%, #020814);
+}
+[data-theta-skin="studio"] .theta-backdrop, .theta-backdrop[data-theta-skin="studio"] {
+  background-image: linear-gradient(to bottom, #B9BEC2, #E2E5E7 58%, #D9DCDF 60%, #C6CACE);
 }
 /* ボタン・台の影（POP・WINDOW は右下にずらした影、BRAUN・SOFT は浮き出し、DUSK は accent 色で光る縁） */
 .theta-pop-shadow { box-shadow: var(--shadow); }
