@@ -415,9 +415,9 @@ val AurumPalette = Palette(
     card = Color(0xEB0B1A3D),
 )
 
-/** STUDIO（灰色の製図台）：淡い灰色の空と床、地平線と遠近の床の方眼。区画は薄い白の台を細い線で囲み、見出しは上に小さな灰色の文字。選んでいるものは黒い帯に白い文字 */
+/** STUDIO（灰色の製図台）：上の青みがかった濃い灰色から下のほぼ白への縦のグラデーション。区画は薄い白の台を細い線で囲み、見出しは上に小さな灰色の文字。選んでいるものは黒い帯に白い文字 */
 val StudioPalette = Palette(
-    bg = Color(0xFFD3D7DA),
+    bg = Color(0xFFB4BCBE),
     panel = Color(0xFFE6E8EA),
     raised = Color(0xFFDCDFE2),
     fg = Color(0xFF141618),

@@ -36,7 +36,7 @@ BACKDROPS = {
              "    repeating-linear-gradient(to bottom, rgba(255,255,255,.04) 0 1px, transparent 1px 40px),\n"
              "    linear-gradient(to bottom right, #D8957F, #9C8078, #4E6766, #263D3F)"),
     "velvet": "radial-gradient(ellipse at 50% 38%, #1F4C96, #0E2860 35%, #071330 65%, #020814)",
-    "studio": "linear-gradient(to bottom, #B9BEC2, #E2E5E7 58%, #D9DCDF 60%, #C6CACE)",
+    "studio": "linear-gradient(to bottom, #6B7577, #9EA6A8 40%, #C9D1D3 70%, #EDF3F4)",
     "dots": "radial-gradient(circle, color-mix(in srgb, var(--fg) 13%, transparent) 1.3px, transparent 1.6px)",
 }
 # 模様の繰り返しの大きさ（background-image に書けないもの）

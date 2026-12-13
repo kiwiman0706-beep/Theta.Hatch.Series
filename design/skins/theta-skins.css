@@ -405,7 +405,7 @@
   color-scheme: dark;
 }
 [data-theta-skin="studio"] {
-  --bg: #D3D7DA;
+  --bg: #B4BCBE;
   --panel: #E6E8EA;
   --raised: #DCDFE2;
   --fg: #141618;
@@ -461,7 +461,7 @@
   background-image: radial-gradient(ellipse at 50% 38%, #1F4C96, #0E2860 35%, #071330 65%, #020814);
 }
 [data-theta-skin="studio"] .theta-backdrop, .theta-backdrop[data-theta-skin="studio"] {
-  background-image: linear-gradient(to bottom, #B9BEC2, #E2E5E7 58%, #D9DCDF 60%, #C6CACE);
+  background-image: linear-gradient(to bottom, #6B7577, #9EA6A8 40%, #C9D1D3 70%, #EDF3F4);
 }
 /* ボタン・台の影（POP・WINDOW は右下にずらした影、BRAUN・SOFT は浮き出し、DUSK は accent 色で光る縁） */
 .theta-pop-shadow { box-shadow: var(--shadow); }
