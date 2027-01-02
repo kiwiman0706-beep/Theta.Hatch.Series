@@ -1,6 +1,6 @@
 # Theta Congre Hatch（congre）のメモ
 
-- 更新：2027-01-02（0.3.0）
+- 更新：2027-01-02（0.4.0。MP4 で保存）
 - スレッド：https://claude.ai/code/session_012DXkbxwHJ5nvZHJcipnHz3
 - 状態：実機確認待ち
 
@@ -41,6 +41,6 @@
 
 ## 実機で確かめること
 
-- [ ] Windows の Chrome と、実際の学会サイトでの録画
+- [ ] Windows の Chrome（MP4 の音が AAC か）と、実際の学会サイトでの録画
 - [ ] CBCM からの配布と自動更新
 - [ ] 長時間・一晩の連続録画、NAS への書き出し
