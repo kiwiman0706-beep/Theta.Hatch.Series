@@ -1,6 +1,6 @@
 # Theta Congre Hatch（congre）のメモ
 
-- 更新：2027-01-02（0.4.0。MP4 で保存）
+- 更新：2027-01-02（0.5.0。MP4 で保存、再生ボタンを自動で押す）
 - スレッド：https://claude.ai/code/session_012DXkbxwHJ5nvZHJcipnHz3
 - 状態：実機確認待ち
 
